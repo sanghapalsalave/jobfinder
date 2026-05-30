@@ -1,0 +1,73 @@
+from __future__ import annotations
+
+from app.models import JobPosting, WorkMode
+
+
+SAMPLE_JOBS: list[JobPosting] = [
+    JobPosting(
+        id="jf-001",
+        title="Backend Python Engineer",
+        company="Nimbus Health",
+        location="Remote",
+        work_mode=WorkMode.remote,
+        description="Build FastAPI services, event-driven workers, and Postgres-backed APIs.",
+        skills=["python", "fastapi", "postgres", "docker", "aws"],
+        experience_min=3,
+        salary_min=130000,
+        salary_max=165000,
+        apply_url="https://example.com/jobs/jf-001",
+    ),
+    JobPosting(
+        id="jf-002",
+        title="AI Workflow Engineer",
+        company="VectorWorks Labs",
+        location="San Francisco, CA",
+        work_mode=WorkMode.hybrid,
+        description="Design LangGraph agents, retrieval pipelines, and production LLM tools.",
+        skills=["python", "langgraph", "langchain", "fastapi", "redis"],
+        experience_min=4,
+        salary_min=150000,
+        salary_max=190000,
+        apply_url="https://example.com/jobs/jf-002",
+    ),
+    JobPosting(
+        id="jf-003",
+        title="Full Stack Developer",
+        company="LedgerPilot",
+        location="New York, NY",
+        work_mode=WorkMode.hybrid,
+        description="Ship React dashboards and Python APIs for finance operations.",
+        skills=["python", "react", "typescript", "fastapi", "postgres"],
+        experience_min=2,
+        salary_min=115000,
+        salary_max=145000,
+        apply_url="https://example.com/jobs/jf-003",
+    ),
+    JobPosting(
+        id="jf-004",
+        title="Cloud Platform Engineer",
+        company="ArcGrid",
+        location="Austin, TX",
+        work_mode=WorkMode.onsite,
+        description="Own Kubernetes infrastructure, observability, CI/CD, and AWS automation.",
+        skills=["aws", "kubernetes", "terraform", "docker", "python"],
+        experience_min=5,
+        salary_min=140000,
+        salary_max=180000,
+        apply_url="https://example.com/jobs/jf-004",
+    ),
+    JobPosting(
+        id="jf-005",
+        title="Data API Engineer",
+        company="BrightMarket",
+        location="Remote",
+        work_mode=WorkMode.remote,
+        description="Create reliable data APIs, batch jobs, and analytics integrations.",
+        skills=["python", "fastapi", "sql", "airflow", "gcp"],
+        experience_min=3,
+        salary_min=125000,
+        salary_max=155000,
+        apply_url="https://example.com/jobs/jf-005",
+    ),
+]
+

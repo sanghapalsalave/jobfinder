@@ -1,0 +1,2 @@
+"""Job finder agent package."""
+
